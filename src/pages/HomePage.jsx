@@ -60,7 +60,7 @@ export default function HomePage() {
             <div className="row g-4">
               {data.events.slice(0, 3).map((event) => (
                 <div className="col-md-6 col-xl-4" key={event.id}>
-                  <EventCard event={event} onDelete={() => {}} />
+                  <EventCard event={event} onDelete={() => {}} showActions={false} />
                 </div>
               ))}
             </div>

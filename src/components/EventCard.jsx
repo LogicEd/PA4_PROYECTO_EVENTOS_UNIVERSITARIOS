@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { eventStatus, formatDate } from '../utils/formatters';
 
-export default function EventCard({ event, onDelete }) {
+export default function EventCard({ event, onDelete, showActions = true }) {
   const status = eventStatus(event.date);
   const place = event.modality === 'Virtual' ? 'Sala virtual' : event.location;
 
@@ -22,19 +22,21 @@ export default function EventCard({ event, onDelete }) {
           <div><strong>Ponente:</strong> {event.speaker}</div>
           <div><strong>Capacidad:</strong> {event.capacity} participantes</div>
         </div>
-        <div className="d-flex gap-2 mt-auto">
-          <Link className="btn btn-outline-primary btn-sm flex-grow-1" to={`/eventos/${event.id}/editar`}>
-            Editar
-          </Link>
-          <button
-            className="btn btn-outline-danger btn-sm"
-            type="button"
-            onClick={() => onDelete(event)}
-            aria-label={`Eliminar ${event.title}`}
-          >
-            Eliminar
-          </button>
-        </div>
+        {showActions && (
+          <div className="d-flex gap-2 mt-auto">
+            <Link className="btn btn-outline-primary btn-sm flex-grow-1" to={`/eventos/${event.id}/editar`}>
+              Editar
+            </Link>
+            <button
+              className="btn btn-outline-danger btn-sm"
+              type="button"
+              onClick={() => onDelete(event)}
+              aria-label={`Eliminar ${event.title}`}
+            >
+              Eliminar
+            </button>
+          </div>
+        )}
       </div>
     </article>
   );

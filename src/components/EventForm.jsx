@@ -20,8 +20,8 @@ function validate(values) {
   if (!values.time) errors.time = 'Seleccione una hora.';
   if (!values.speaker.trim()) errors.speaker = 'Ingrese el nombre del ponente.';
   if (Number(values.capacity) < 1) errors.capacity = 'La capacidad debe ser mayor que cero.';
-  if (values.modality === 'Presencial' && !values.location.trim()) errors.location = 'Ingrese el lugar.';
-  if (values.modality === 'Virtual' && !values.link.trim()) errors.link = 'Ingrese el enlace de acceso.';
+  if (values.modality !== 'Virtual' && !values.location.trim()) errors.location = 'Ingrese el lugar.';
+  if (values.modality !== 'Presencial' && !values.link.trim()) errors.link = 'Ingrese el enlace de acceso.';
   if (values.description.trim().length < 15) errors.description = 'La descripción debe tener al menos 15 caracteres.';
   return errors;
 }
