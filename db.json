@@ -1,0 +1,52 @@
+{
+  "events": [
+    {
+      "id": 1,
+      "title": "Inteligencia artificial aplicada a la ingeniería",
+      "type": "Conferencia",
+      "date": "2026-08-20",
+      "time": "16:00",
+      "modality": "Híbrida",
+      "location": "Auditorio principal - Campus Huancayo",
+      "link": "https://meet.google.com/demo-ia",
+      "capacity": 120,
+      "speaker": "Dra. Andrea Torres",
+      "description": "Conferencia sobre aplicaciones responsables de inteligencia artificial en proyectos de ingeniería y mejora de procesos."
+    },
+    {
+      "id": 2,
+      "title": "Taller de desarrollo frontend con React",
+      "type": "Taller",
+      "date": "2026-08-27",
+      "time": "09:00",
+      "modality": "Presencial",
+      "location": "Laboratorio de cómputo 204",
+      "link": "",
+      "capacity": 35,
+      "speaker": "Ing. Carlos Mendoza",
+      "description": "Taller práctico para crear componentes reutilizables, rutas, formularios e integración con una API REST."
+    },
+    {
+      "id": 3,
+      "title": "Seminario de innovación y emprendimiento",
+      "type": "Seminario",
+      "date": "2026-09-05",
+      "time": "18:30",
+      "modality": "Virtual",
+      "location": "",
+      "link": "https://meet.google.com/demo-innovacion",
+      "capacity": 200,
+      "speaker": "Mg. Lucía Fernández",
+      "description": "Experiencias y herramientas para convertir problemas del entorno en propuestas de valor sostenibles."
+    }
+  ],
+  "participants": [
+    { "id": 1, "name": "Julio Sullca", "email": "julio.sullca@continental.edu.pe", "code": "20260001", "role": "Estudiante" },
+    { "id": 2, "name": "María Quispe", "email": "maria.quispe@continental.edu.pe", "code": "DOC-104", "role": "Docente" },
+    { "id": 3, "name": "Edwin Sullca", "email": "edwin.sullca@continental.edu.pe", "code": "20260002", "role": "Estudiante" }
+  ],
+  "enrollments": [
+    { "id": 1, "eventId": 1, "participantId": 1, "registeredAt": "2026-07-10T14:30:00.000Z" },
+    { "id": 2, "eventId": 2, "participantId": 3, "registeredAt": "2026-07-11T10:00:00.000Z" }
+  ]
+}
