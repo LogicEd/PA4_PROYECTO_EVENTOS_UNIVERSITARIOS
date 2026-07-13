@@ -1,6 +1,6 @@
 # UC Eventos - Plataforma de eventos universitarios
 
-Proyecto de evaluación final del curso **Ingeniería Web**. La aplicación permite gestionar eventos académicos, participantes e inscripciones mediante React y una API REST simulada con JSON Server.
+Proyecto del curso **Ingeniería Web**. La aplicación permite gestionar eventos académicos, participantes e inscripciones mediante React y una API REST simulada con JSON Server.
 
 ## Funcionalidades
 
@@ -73,11 +73,6 @@ src/
 | GET/POST | `/enrollments` | Consultar y registrar inscripciones |
 | DELETE | `/enrollments/:id` | Cancelar inscripción |
 
-## Publicación en GitHub
-
-1. Crear un repositorio vacío en GitHub.
-2. Abrir una terminal dentro de esta carpeta.
-3. Ejecutar:
 
 ```bash
 git remote add origin https://github.com/USUARIO/uc-eventos.git
@@ -91,8 +86,3 @@ Este proyecto ya contiene historial de commits. Verificarlo con:
 git log --oneline
 ```
 
-## Integrantes
-
-- Apellido y nombre 1
-- Apellido y nombre 2
-- Apellido y nombre 3
